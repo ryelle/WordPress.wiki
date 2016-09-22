@@ -1,6 +1,20 @@
 ## Working with SVG Icons
 
-[TBA]
+[TBA, will detail grunt workflow]
+
+## Displaying the new SVG Icons
+
+We'll use a new PHP function to display the SVG code, so that we can update the attributes as needed. You can use this by dropping the following code where you want an icon to display (in this case, the down arrow):
+
+`<?php echo wp_icon( 'dashicons-arrow-down' ); ?>`
+
+If the icon should have a title (for screen readers), you can also pass that in like this:
+
+`<?php echo wp_icon( 'dashicons-plus', array( 'title' => __( 'Add Item' ) ) ); ?>`
+
+The function returns a string, you can add it to an existing string, or echo it directly. You don't need to escape this, or translate it. The title should be translated (as above).
+
+If this function doesn't fit your use, open a ticket so we can discuss updating it - eventually this should be the only way to use dashicons, so we want to make sure it's flexible enough for everyone.
 
 ## Using GitHub
 
