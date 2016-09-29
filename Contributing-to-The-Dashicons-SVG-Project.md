@@ -18,7 +18,7 @@ If this function doesn't fit your use, open a ticket so we can discuss updating 
 
 ## Using GitHub
 
-1. Clone this repository into your own GitHub account, and pull _that_ down to your computer
+1. Fork (top right button) this repository into your own GitHub account, and pull _that_ down to your computer
 2. Check out the `add/dashicons-svg` branch
 3. Create a branch off `add/dashicons-svg`, and make your changes to that new branch
 4. Commit in small batches
