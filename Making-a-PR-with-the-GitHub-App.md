@@ -1,4 +1,4 @@
-## Step 1: Fork the Repo
+## Fork the Repo
 
 ![](https://cldup.com/BbUkjn9dfM.png)
 **1. Go to https://github.com/ryelle/WordPress/**
