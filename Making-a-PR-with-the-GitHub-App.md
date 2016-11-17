@@ -17,3 +17,13 @@ Wait for it to clone
 
 ![](https://cldup.com/NHaIn2pwXP.png)
 All set!
+
+## Making a branch
+
+![](https://cloudup.com/iIgKVsU8ZqB)
+Click the "Branch" icon on the top left, next to the branch name
+
+![](https://cldup.com/QZ07i7-uoa.png)
+Add your branch name and click "Create branch"
+
+## Making a change to your branch
