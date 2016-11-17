@@ -76,3 +76,24 @@
 
 ## Create a PR
 
+**1. Ignore the PR button in the GitHub app — the process is better on GitHub itself**
+
+***
+
+![](https://cldup.com/JYwavvIC-D.png)
+**2. Go to your GitHub fork on GitHub.com. You can do this easily by right-clicking on your repo in the GitHub app and clicking "View on GitHub"**
+
+***
+
+![](https://cldup.com/4mhuZaT56G.png)
+**3. On your repo page, you'll see a new callout with your recently pushed branch. To make this into a PR, click the "Compare & pull request" button**
+
+***
+
+![](https://cldup.com/jF12Zgm0jk.png)
+**4. This will open a new PR. Confirm (or write) a commit message describing what you're adding in this PR and why you're adding it. Then, click "Create pull request.**
+
+***
+
+![](https://cldup.com/kH5cQrFush.png)
+**5. Your new PR has been created!**
