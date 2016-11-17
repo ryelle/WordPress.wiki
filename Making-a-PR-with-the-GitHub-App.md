@@ -20,7 +20,7 @@ All set!
 
 ## Making a branch
 
-![](https://cloudup.com/iIgKVsU8ZqB)
+![](https://cldup.com/skdLuVVKVj.png)
 Click the "Branch" icon on the top left, next to the branch name
 
 ![](https://cldup.com/QZ07i7-uoa.png)
