@@ -43,3 +43,36 @@
 ***
 
 ## Making a change to your branch
+
+![](https://cldup.com/mTVzPmREjE.png)
+**1. Make and change a save in your text editor**
+
+***
+
+![](https://cldup.com/Aabu_fTwE2.png)
+**2. Go back to the GitHub app and see "1 Uncommitted Change"**
+
+***
+
+![](https://cldup.com/rSKSX4BIGo.png)
+**3. Add a commit message and click "Commit to [Branch Name]"**
+
+***
+
+![](https://cldup.com/PERaBELHQj.png)
+**4. You'll see your new commit at the bottom of the commit screen**
+
+***
+
+![](https://cldup.com/gSrFapFegs.png)
+**5. Publish your branch to your forked repo by clicking the "Publish" button in the top right corner**
+
+***
+
+![](https://cldup.com/KyJr_XBNkl.png)
+**6. "Publish" will change to "Sync." From now on, when you make commits, you'll press "Sync" to send them to your forked repo.**
+
+***
+
+## Create a PR
+
