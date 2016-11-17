@@ -15,7 +15,7 @@
 
 ***
 
-![](https://cldup.com/kNyIqAZElX.png)
+![](https://cldup.com/RP5XyuVTmE.png)
 **4. Pick where you want your new repo to live**
 
 ***
@@ -97,3 +97,18 @@
 
 ![](https://cldup.com/kH5cQrFush.png)
 **5. Your new PR has been created!**
+
+## Creating a new branch
+
+![](https://cldup.com/40868p11RV.png)
+**1. Switch your branch back to `/add/dashicons-svg` using the branch dropdown**
+
+***
+
+![](https://cldup.com/V3r3Q436if.png)
+**2. Press the "sync" button to make sure you have the latest changes in the `/add/dashicons-svg` branch**
+
+***
+
+![](https://cldup.com/XgV6Lw17mH.png)
+**3. Click the branch icon again to create a new branch from `/add/dashicons-svg`**
