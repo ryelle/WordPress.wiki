@@ -25,15 +25,18 @@ If this function doesn't fit your use, open a ticket so we can discuss updating 
 
 ## Using GitHub
 
-1. Fork (top right button) this repository into your own GitHub account, and pull _that_ down to your computer
+1. Fork (top right button) this repository into your own GitHub account, and pull _that_ down to your computer ([step-by-step screenshots using the github app](https://github.com/ryelle/WordPress/wiki/Making-a-PR-with-the-GitHub-App#forking-the-repo))
 2. Check out the `add/dashicons-svg` branch
-3. Create a branch off `add/dashicons-svg`, and make your changes to that new branch
-4. Commit in small batches
-5. When you have something ready to share, create a PR by visiting [this repo & clicking "New Pull Request"](https://github.com/ryelle/WordPress/compare)
+3. Create a branch off `add/dashicons-svg`, and make your changes to that new branch ([step-by-step screenshots using the github app](https://github.com/ryelle/WordPress/wiki/Making-a-PR-with-the-GitHub-App#making-a-branch))
+4. Commit in small batches ([step-by-step screenshots using the github app](https://github.com/ryelle/WordPress/wiki/Making-a-PR-with-the-GitHub-App#making-a-change-to-your-branch))
+5. When you have something ready to share, create a PR by visiting [this repo & clicking "New Pull Request"](https://github.com/ryelle/WordPress/compare) ([step-by-step screenshots using the github app](https://github.com/ryelle/WordPress/wiki/Making-a-PR-with-the-GitHub-App#create-a-pr))
 6. Select your branch from the options, and review the diff it generates
 7. It should include your commits & the files you've updated. If there are any other changes, you might be comparing against the wrong branch. The "base" should be `add/dashicons-svg`.
 8. Submit your PR! 🎉 
 9. We'll review it & merge it in.
+
+To create another branch and PR, follow steps 2-8 (use `git pull` to update `add/dashicons-svg` after step 2). ([step-by-step screenshots using the github app](
+https://github.com/ryelle/WordPress/wiki/Making-a-PR-with-the-GitHub-App#creating-a-new-branch))
 
 ### Tips
 
