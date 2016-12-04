@@ -5,7 +5,7 @@
 1. CD into the root directory
 1. Type npm install
 1. Type grunt
-1. After everything's done running, you'll see a build folder in the project folder. That's where you'll set up Wordpress. Point a domain to the build folder and finish the local install.
+1. After everything's done running, you'll see a build folder in the project folder. That's where you'll set up WordPress. Point a domain to the build folder and finish the local install.
 1. Log in to see the svg icons everywhere.
 1. Changes should be made to the /src directory, not the /build directory. If you run grunt watch, your changes will be immediately pushed to the build directory.
 
